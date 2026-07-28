@@ -49,6 +49,16 @@ export const projects: Project[] = [
 		link: '/proyectos/servidor-casero-n8n',
 		featured: true,
 	},
+	{
+		id: 5,
+		type: 'website',
+		title: 'Hospedaje Virgen del Carmen',
+		des: 'Sitio web desarrollado para un cliente con PHP, phpMyAdmin y SQL, desplegado en un VPS propio.',
+		img: '/p4.svg',
+		iconLists: ['/c.svg', '/psql.svg', '/dock.svg'],
+		link: 'https://hospedajevirgendelcarmen.com/',
+		featured: true,
+	},
 ];
 
 export const companies = [
