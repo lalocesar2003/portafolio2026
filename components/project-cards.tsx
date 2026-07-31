@@ -7,6 +7,7 @@ import type { Project } from '@/types/project';
 
 import { PinContainer } from './ui/pin-container';
 import { ServerLabCover } from './server-lab-cover';
+import { VideoAutomatizerCover } from './video-automatizer-cover';
 
 export const ProjectGrid = ({ projects }: { projects: Project[] }) => {
 	return (
@@ -48,6 +49,10 @@ const ProjectCard = ({ project: item }: { project: Project }) => {
 					{item.slug === 'servidor-casero-n8n' ? (
 						<div className='absolute inset-0 z-10'>
 							<ServerLabCover />
+						</div>
+					) : item.slug === 'videoautomatizer' ? (
+						<div className='absolute inset-0 z-10'>
+							<VideoAutomatizerCover />
 						</div>
 					) : (
 						<Image

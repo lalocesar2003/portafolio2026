@@ -4,6 +4,7 @@ import { ArrowLeftIcon, ArrowRightIcon, FolderKanbanIcon } from 'lucide-react';
 
 import type { Project } from '@/types/project';
 import { ServerLabCover } from './server-lab-cover';
+import { VideoAutomatizerCover } from './video-automatizer-cover';
 
 export const ProjectArticleLayout = ({
 	project,
@@ -64,6 +65,8 @@ export const ProjectArticleLayout = ({
 					<div className='relative aspect-[16/8] overflow-hidden border border-white/[0.1] bg-[#13162d]'>
 						{project.slug === 'servidor-casero-n8n' ? (
 							<ServerLabCover />
+						) : project.slug === 'videoautomatizer' ? (
+							<VideoAutomatizerCover />
 						) : (
 							<Image
 								src={project.img}

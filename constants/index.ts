@@ -59,6 +59,17 @@ export const projects: Project[] = [
 		link: 'https://hospedajevirgendelcarmen.com/',
 		featured: true,
 	},
+	{
+		id: 6,
+		type: 'article',
+		slug: 'videoautomatizer',
+		title: 'videoautomatizer',
+		des: 'Asistente de B-roll automático para videos cortos usando Python, Streamlit, Ollama, Pexels API y ffmpeg.',
+		img: '/projects/videoautomatizer/panel-streamlit.png',
+		iconLists: ['/py.svg', '/streamlit.svg', '/ffmpeg.svg'],
+		link: '/proyectos/videoautomatizer',
+		featured: true,
+	},
 ];
 
 export const companies = [
